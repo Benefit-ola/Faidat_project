@@ -1,8 +1,10 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import Navbar from "./Components/Nav/nav";
+
 import Footer from "./pages/Footer/Footer";
 import React from "react";
-import { Navigator } from "./Route/Navigator";
+// import { Navigator } from "./Route/Navigator";
+import Navbar from "./Components/NavBar/NavBar";
+import { Navigator } from "./Pages/route/Navigator/Navigator";
 
 const Index = () => {
   return (
