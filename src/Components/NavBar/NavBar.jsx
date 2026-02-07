@@ -2,6 +2,7 @@ import React from 'react'
 import { GiHamburgerMenu } from 'react-icons/gi'
   import { useState } from "react";
 import { IoClose } from 'react-icons/io5';
+// import { Link } from 'react-router-dom';
 
 const Navbar = () => {
 
@@ -17,11 +18,11 @@ const [isOpen, setIsOpen] = useState(false)
         <div className={`flex flex-col md:flex-row md:gap-6 items-center gap-4
   ${isOpen ? "block" : "hidden"} md:block`}>
           <ul className='flex flex-col gap-4 justify-between md:flex-row items-center '>
-            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 ease-in-out hover:scale-110'>Home</li>
-            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>About</li>
-            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>Skills</li>
-            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>Project</li>
-            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>Contact</li>
+            <a href="#home"><li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 ease-in-out hover:scale-110'>Home</li></a>
+            <a href="#about"><li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>About</li></a>
+            <a href="#skills"><li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>Skills</li></a>
+            <a href="#project"><li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>Project</li></a>
+            <a href="#contact"><li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>Contact</li></a>
           </ul>
         </div>
             <button
