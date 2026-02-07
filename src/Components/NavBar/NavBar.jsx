@@ -5,8 +5,7 @@ import { IoClose } from 'react-icons/io5';
 
 const Navbar = () => {
 
-const [isOpen, setIsOpen] = useState(false);
-// const [isclose, setIsClose] = useState(false);
+const [isOpen, setIsOpen] = useState(false)
   return (
     <div className=' fixed top-0 left-0 w-full  shadow-md z-50 transition-all duration-500 ease-in-out  bg-gradient-to-r from-orange-200 via-orange-300 to-orange-400 '>
       <div className='p-4 max-w-7xl mx-auto '>
@@ -15,7 +14,8 @@ const [isOpen, setIsOpen] = useState(false);
         
           <h2 className='font-bold text-2xl cursor-pointer'>Faidat.Dev</h2>
       
-        <div className={isOpen ? "block" : "hidden"}>
+        <div className={`flex flex-col md:flex-row md:gap-6 items-center gap-4
+  ${isOpen ? "block" : "hidden"} md:block`}>
           <ul className='flex flex-col gap-4 justify-between md:flex-row items-center '>
             <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 ease-in-out hover:scale-110'>Home</li>
             <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>About</li>
