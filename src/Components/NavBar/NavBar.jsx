@@ -7,7 +7,7 @@ const Navbar = () => {
 
 const [isOpen, setIsOpen] = useState(false)
   return (
-    <div className=' fixed top-0 left-0 w-full  shadow-md z-50 transition-all duration-500 ease-in-out  bg-gradient-to-r from-orange-200 via-orange-300 to-orange-400 '>
+    <div className=' fixed top-0 left-0 w-full  shadow-md z-50 transition-all duration-500 ease-in-out  bg-gradient-to-r from-orange-100 via-orange-200 to-orange-300 '>
       <div className='p-4 max-w-7xl mx-auto '>
         <div className='flex justify-between  m'>
         

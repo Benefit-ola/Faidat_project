@@ -1,11 +1,78 @@
-import React from 'react'
+import React from "react";
+import { heroimage } from "../../Components/Constant";
+import { FaRegHeart } from "react-icons/fa";
+import AboutCard from "./AboutCard";
 
 const About = () => {
-  return (
-    <div>
-      
-    </div>
-  )
-}
+  const About = [
+    {
+      icon: <FaRegHeart />
+,
+      title: "Clean Code",
+      description: "I write clean, maintainable code that is easy to understand and modify.",
+    },
+        {
+      icon:<FaRegHeart />,
+      title: "passion ",
+      description: "I genuinely love what I do and it shows in my work",
+    },
+        {
+      icon:<FaRegHeart />,
+      title: "Always Learning",
+      description: "I'm constantly growing and exploring new technologies.",
 
-export default About
+
+    }
+  ]
+  return (
+    <>
+      <div>
+        <h1 className=" font-bold text-center text-5xl mt-10">About Me</h1>
+        <div className="flex flex-col md:flex-row gap-10 mt-10 w-full mx-auto px-6 py-10 items-center justify-center">
+          <div>
+            <img
+              src={heroimage}
+              alt=""
+              className=" rounded-2xl object-cover w-[65%] mx-auto"
+            />
+          </div>
+          <div className="">
+            <p className="  text-gray-600  mx-auto text-lg">
+              Hello! I'm{" "}
+              <span className="font-bold text-orange-400 text-xl">Olawuyi Faidat</span>,
+              a passionate frontend developer based in Nigeria. I love
+              creating beautiful and functional websites that provide great user
+              experiences.
+            </p>
+            <p className=" text-gray-600 max-w-4xl mx-auto text-lg mt-5">
+              My journey into web development started with curiosity about how
+              websites work. Now, I'm dedicated to building responsive, accessible, and visually appealing web applications. foundation in
+              HTML, CSS, and JavaScript, I specialize in crafting responsive and
+              interactive websites that captivate users. I thrive on turning
+              ideas into reality through clean code and creative design. When
+              I'm not coding, you can find me exploring the latest trends in web
+              development or working on personal projects to further enhance my
+              skills.
+            </p>
+     <div className="flex  gap-4 mt-5 ">
+  {About.map((item, index) => (
+    <AboutCard
+      key={index}
+      icon={item.icon}
+      title={item.title}
+      description={item.description}
+      className=""
+    />
+  ))}
+</div>
+
+          </div>
+         
+        </div>
+  
+     </div> 
+    </>
+  );
+};
+
+export default About;
