@@ -8,7 +8,7 @@ import { Navigator } from "./Pages/route/Navigator/Navigator";
 
 const Index = () => {
   return (
-    <div className=" bg-orange-100 " >
+    <div className=" bg-orange-200 " >
       {/* <Navbar />
       <main>
         <HeroSection />

@@ -1,23 +1,40 @@
 import React from 'react'
+import { GiHamburgerMenu } from 'react-icons/gi'
+  import { useState } from "react";
+import { IoClose } from 'react-icons/io5';
 
 const Navbar = () => {
+
+const [isOpen, setIsOpen] = useState(false);
+// const [isclose, setIsClose] = useState(false);
   return (
-    <div className=''>
-      <div className='p-5 '>
+    <div className=' fixed top-0 left-0 w-full  shadow-md z-50 transition-all duration-500 ease-in-out  bg-gradient-to-r from-orange-200 via-orange-300 to-orange-400 '>
+      <div className='p-4 max-w-7xl mx-auto '>
         <div className='flex justify-between  m'>
-        <h2 className='font-bold text-2xl cursor-pointer'>Faidat.Dev</h2>
-        <div >
-          <ul className='flex gap-4 justify-between'>
-            <li className='font-bold text-lg cursor-pointer'>Home</li>
-            <li className='font-bold text-lg cursor-pointer'>About</li>
-            <li className='font-bold text-lg cursor-pointer'>Skills</li>
-            <li className='font-bold text-lg cursor-pointer'>Project</li>
-            <li className='font-bold text-lg cursor-pointer'>Contact</li>
+        
+        
+          <h2 className='font-bold text-2xl cursor-pointer'>Faidat.Dev</h2>
+      
+        <div className={isOpen ? "block" : "hidden"}>
+          <ul className='flex flex-col gap-4 justify-between md:flex-row items-center '>
+            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 ease-in-out hover:scale-110'>Home</li>
+            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>About</li>
+            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>Skills</li>
+            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>Project</li>
+            <li className='font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110'>Contact</li>
           </ul>
         </div>
-      </div></div>
+            <button
+          className="md:hidden"
+          onClick={() => setIsOpen(!isOpen)}
+        >
+          {isOpen ? <IoClose className="text-2xl" /> : <GiHamburgerMenu className="text-2xl" />}
+        </button>
+      </div>
+      </div>
       <hr className='text-gray-200' />
       
+
     </div>
   )
 }

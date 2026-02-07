@@ -1,8 +1,9 @@
 import React from "react";
-// import { heroImage } from "../../constants";
+
 import Button from "../../../share/Button";
 import { FaArrowDown } from "react-icons/fa";
 import { Typewriter } from "react-simple-typewriter";
+import { heroimage } from "../Constant";
 
 const HeroSection = () => {
   return (
@@ -13,7 +14,7 @@ const HeroSection = () => {
       >
         <div className="p-10 w-fullw-full lg:w-1/2 space-y-4 text-center lg:text-left">
           <h1 className="font-bold text-5xl leading-tight w-[35.5rem] animate-fade-up ">
-            Hi, I'm <span className="text-orange-200">Olawuyi Faidat</span>
+            Hi, I'm <span className="text-orange-300">Olawuyi Faidat</span>
             <span className="inline-block origin-bottom-right animate-wave">
               👋
             </span>
@@ -53,9 +54,9 @@ const HeroSection = () => {
             </Button>
           </div>
         </div>
-        {/* <div>
-          <img src={heroImage} alt="" className=" rounded-lg object-cover" />
-        </div> */}
+        <div>
+          <img src={heroimage} alt="" className=" rounded-full object-cover w-[65%] mx-auto" />
+        </div>
       </div>
     </>
   );

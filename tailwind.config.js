@@ -6,6 +6,9 @@ export default {
   ],
   theme: {
     extend: {
+      background: {
+        heroimage:"url('/src/assets/mom.jpeg')"
+      },
       keyframes: {
         wave: {
           '0%': { transform: 'rotate(0deg)' },

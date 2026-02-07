@@ -1,7 +1,7 @@
 import React from 'react'
 
 /*image */
-// export {default as heroImage} from "../assets/abbey.JPG";
+export {default as heroimage} from "../../assets/faidat2.JPG";
 /*path */
 export const home = "/";
 export const about = "/about";
