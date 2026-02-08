@@ -4,6 +4,8 @@ import About from '../About/About'
 //  import { About } from '../../Components/Constant'
  import HeroSection from '../../Components/HeroSection/HeroSection'
 import Skills from '../Skills/Skills'
+import Contact from '../Contact/Contact'
+import Service from '../myService/Service'
 
 // const Home = () => {
 //   return (
@@ -30,6 +32,13 @@ const Home = () => {
          <section id="skills" className="scroll-mt-24">
         <Skills />
       </section>
+       <section id="services" className="scroll-mt-24">
+        <Service/>
+      </section>
+       <section id="contact" className="scroll-mt-24">
+        <Contact/>
+      </section>
+      
 
     </div>
   )

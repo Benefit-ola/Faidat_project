@@ -27,6 +27,11 @@ const Navbar = () => {
                   About
                 </li>
               </a>
+               <a href="#services">
+                <li className="font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110">
+                  Services
+                </li>
+              </a>
               <a href="#skills">
                 <li className="font-bold text-lg cursor-pointer transition-all duration-300 hover:text-orange-500 hover:scale-110">
                   Skills

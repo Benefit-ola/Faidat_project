@@ -5,7 +5,8 @@ import Home from "../../Home/Home";
 import Projects from "../../Projects/Project";
 import Contact from "../../Contact/Contact";
 import Skills from "../../Skills/Skills";
-import {  contact, home, projects, skills } from "../Paths";
+import {  contact, home, projects, services, skills } from "../Paths";
+import Service from "../../myService/Service";
 
 
 
@@ -35,4 +36,9 @@ export const Navigator = [
     path: contact,
     element: <Contact />,
   },
+    {
+    path: services,
+    element: <Service />,
+  },
 ];
+

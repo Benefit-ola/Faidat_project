@@ -33,7 +33,7 @@ const Skills = () => {
       <div className="p-3">
         <div className="flex flex-col items-center">
           
-          <h2 className="text-5xl font-bold mb-4">My Skills</h2>
+          <h2 className="text-5xl font-bold mb-4">My <span className="text-orange-500">Skills</span></h2>
           <p className="mb-6 text-orange-300 text-lg">
             Technologies I work with to bring ideas to life
           </p>
@@ -43,9 +43,9 @@ const Skills = () => {
           {skillsData.map((skill, index) => (
             <div
               key={index}
-              className="bg-white p-10 rounded-lg shadow-md hover:shadow-lg  duration-300 cursor-pointer transition-transform transform hover:-translate-y-2"
+              className="bg-white p-12 rounded-lg shadow-md hover:shadow-lg  duration-300 cursor-pointer transition-transform transform hover:-translate-y-2"
             >
-              <div className=" w-20 h-20 mb-4 ">
+              <div className=" w-14 h-14 mb-4 bg-orange-50 ">
                 <img src={skill.icon} alt={skill.title}  className="w-full h-full object-contain "/>
               </div>
               <h3 className="text-xl font-bold">{skill.title}</h3>
