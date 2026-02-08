@@ -2,6 +2,14 @@ import React from 'react'
 
 /*image */
 export {default as heroimage} from "../../assets/faidat2.JPG";
+export{default as css} from "../../assets/css-icon.webp";
+export{default as html} from "../../assets/html-icon (1).webp";
+export{default as js} from "../../assets/js-icon.webp";
+export {default as tailwind} from "../../assets/Tailwindicon.png";
+export {default as react} from "../../assets/react.svg";
+
+export {default as git} from "../../assets/git-icon.webp";
+
 /*path */
 export const home = "/";
 export const about = "/about";

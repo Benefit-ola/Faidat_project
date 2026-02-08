@@ -27,8 +27,8 @@ const About = () => {
   return (
     <>
       <div>
-        <h1 className=" font-bold text-center text-5xl mt-10">About Me</h1>
-        <div className="flex flex-col md:flex-row gap-10 mt-10 w-full mx-auto px-6 py-10 items-center justify-center">
+        <h1 className=" font-bold text-center text-5xl mt-6">About Me</h1>
+        <div className="flex flex-col md:flex-row gap-10 mt-6 w-full mx-auto px-6 py-10 items-center justify-center">
           <div>
             <img
               src={heroimage}

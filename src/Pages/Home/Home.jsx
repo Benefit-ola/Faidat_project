@@ -3,6 +3,7 @@
 import About from '../About/About'
 //  import { About } from '../../Components/Constant'
  import HeroSection from '../../Components/HeroSection/HeroSection'
+import Skills from '../Skills/Skills'
 
 // const Home = () => {
 //   return (
@@ -17,7 +18,7 @@ import About from '../About/About'
 
 const Home = () => {
   return (
-    <div className="scroll-smooth">
+    <div className="scroll-auto">
 
       <section id="home" className="scroll-mt-24">
         <HeroSection />
@@ -25,6 +26,9 @@ const Home = () => {
 
       <section id="about" className="scroll-mt-24">
         <About />
+      </section>
+         <section id="skills" className="scroll-mt-24">
+        <Skills />
       </section>
 
     </div>
