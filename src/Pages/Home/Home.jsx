@@ -6,6 +6,7 @@ import About from '../About/About'
 import Skills from '../Skills/Skills'
 import Contact from '../Contact/Contact'
 import Service from '../myService/Service'
+import Projects from '../Projects/Project'
 
 // const Home = () => {
 //   return (
@@ -37,6 +38,9 @@ const Home = () => {
       </section>
        <section id="contact" className="scroll-mt-24">
         <Contact/>
+      </section>
+        <section id="projects" className="scroll-mt-24">
+        <Projects/>
       </section>
       
 

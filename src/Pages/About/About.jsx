@@ -28,6 +28,9 @@ const About = () => {
     <>
       <div>
         <h1 className=" font-bold text-center text-5xl mt-6">About <span className="text-orange-500"> Me</span></h1>
+        <p className="text-gray-600 text-center mt-5">Get to know me better
+
+</p>
         <div className="flex flex-col md:flex-row gap-10 mt-6 w-full mx-auto px-6 py-10 items-center justify-center">
           <div>
             <img

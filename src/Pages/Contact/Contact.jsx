@@ -177,7 +177,6 @@ const ContactSection = () => {
       </div>
 
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
-        {/* Left text */}
         <div className="w-full md:w-1/2 p-12 space-y-6">
           <h2 className="text-2xl md:text-4xl font-bold leading-tight">
             Let’s work together 🚀
@@ -191,43 +190,28 @@ const ContactSection = () => {
 
           <div className="mt-6">
             <form className="w-full max-w-md space-y-5">
-              {/* Email */}
               <div className="relative group">
-                <MdOutlineMail className="text-2xl text-gray-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
-
-                <input
-                  type="email"
-                  placeholder="your.email@example.com"
-                  className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
+                <MdOutlineMail className="text-2xl text-orange-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
+<p className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
                    outline-none transition
-                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200"
-                />
+                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200">olawuyiodunolafaidat408@gmail.com</p>
               </div>
 
-              {/* Location */}
               <div className="relative group">
-                <IoLocationOutline className="text-2xl text-gray-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
+                <IoLocationOutline className="text-2xl text-orange-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
 
-                <input
-                  type="text"
-                  placeholder="Lagos, Nigeria"
-                  className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
+                <p className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
                    outline-none transition
-                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200"
-                />
+                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200">Lagos, Nigeria</p>
               </div>
 
-              {/* Phone */}
               <div className="relative group">
-                <MdLocalPhone className="text-2xl text-gray-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
+                <MdLocalPhone className="text-2xl text-orange-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
 
-                <input
-                  type="tel"
-                  placeholder="+234 814 336 8795"
-                  className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
+              
+                <p className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
                    outline-none transition
-                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200"
-                />
+                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200" >+234 814 336 8795</p>
               </div>
             </form>
           </div>
@@ -244,13 +228,11 @@ const ContactSection = () => {
           </div>
         </div>
 
-        {/* Right form */}
         <div className="w-full md:w-1/2">
           <div className="bg-white border border-gray-200 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300">
             <h3 className="text-xl font-semibold mb-6">Send me a message</h3>
 
             <form className="space-y-5">
-              {/* Name */}
               <div className="group">
                 <label
                   htmlFor="name"
@@ -267,7 +249,6 @@ const ContactSection = () => {
                 />
               </div>
 
-              {/* Email */}
               <div className="group">
                 <label
                   htmlFor="email"
@@ -284,7 +265,6 @@ const ContactSection = () => {
                 />
               </div>
 
-              {/* Message */}
               <div className="group">
                 <label
                   htmlFor="message"
@@ -301,7 +281,6 @@ const ContactSection = () => {
                 ></textarea>
               </div>
 
-              {/* Button */}
               <button
                 type="submit"
                 className="w-full rounded-lg bg-orange-400 py-3 text-white font-medium

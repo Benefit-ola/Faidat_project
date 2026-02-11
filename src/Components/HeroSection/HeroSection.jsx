@@ -25,7 +25,7 @@ const HeroSection = () => {
               <Typewriter
                 words={[
                   "Frontend Developer",
-                  "UI/UX Designer",
+                  
                   "Web Developer",
                 ]}
                 loop={true}
@@ -43,19 +43,20 @@ const HeroSection = () => {
           </p>
 
           <div className="flex gap-4  ">
+            <a href="projects">
             <Button className="md:py-3 md:px-6 rounded-md py-2 px-4 bg-orange-300 hover:bg-orange-600">
               <span className="flex items-center gap-2">
                 View My Work <FaArrowDown className="animate-bounce" />
               </span>
             </Button>
-
+</a>
             <Button className="py-3 px-6 rounded-md bg-orange-300 hover:bg-orange-600 ">
               Contact Me
             </Button>
           </div>
         </div>
         <div>
-          <img src={heroimage} alt="" className=" rounded-2xl object-cover w-[65%] mx-auto" />
+          <img src={heroimage} alt="" className=" rounded-3xl object-cover w-[70%] mx-auto" />
         </div>
       </div>
     </>

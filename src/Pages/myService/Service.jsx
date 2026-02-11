@@ -78,12 +78,12 @@ const Service = () => {
       description:
         "I build fast, responsive and dynamic websites using modern technologies like React and Tailwind CSS.",
     },
-    {
-      icon: <FaPaintBrush />,
-      title: "UI/UX Design",
-      description:
-        "I design clean, intuitive and engaging user interfaces with a strong focus on usability.",
-    },
+    // {
+    //   icon: <FaPaintBrush />,
+    //   title: "UI/UX Design",
+    //   description:
+    //     "I design clean, intuitive and engaging user interfaces with a strong focus on usability.",
+    // },
     {
       icon: <FaMobileAlt />,
       title: "Mobile Friendly Development",
@@ -110,7 +110,7 @@ const Service = () => {
         My <span className="text-orange-500">Services</span>
       </h2>
 
-      <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
         {services.map((service, index) => (
           <div
             key={index}
@@ -118,7 +118,7 @@ const Service = () => {
                        shadow-sm hover:shadow-lg transition-all duration-300
                        hover:-translate-y-1 cursor-pointer"
           >
-            {/* Icon */}
+            
             <div className="flex items-center justify-center w-14 h-14 rounded-xl
                             bg-orange-50 text-orange-500 text-2xl mb-4 mx-auto
                             group-hover:bg-orange-500 group-hover:text-white
