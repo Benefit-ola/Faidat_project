@@ -106,7 +106,7 @@ const Service = () => {
 
   return (
     <section className="py-12 px-6">
-      <div className="mb-12"> <h2 className="text-center text-4xl md:text-5xl font-bold ">
+      <div className="mb-10"> <h2 className="text-center text-4xl md:text-5xl font-bold ">
         My <span className="text-orange-500">Services</span>
       </h2>
       <p className="mt-5 text-gray-600 md:text-lg text-center text-sm ">

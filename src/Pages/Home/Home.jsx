@@ -1,44 +1,41 @@
-// import React from 'react'
-// import HeroSection from '../../Components/HeroSection/HeroSection'
-import About from "../About/About";
-//  import { About } from '../../Components/Constant'
+import React from "react";
 import HeroSection from "../../Components/HeroSection/HeroSection";
+import About from "../About/About";
 import Skills from "../Skills/Skills";
-import Contact from "../Contact/Contact";
 import Service from "../myService/Service";
 import Projects from "../Projects/Project";
-
-// const Home = () => {
-//   return (
-//     <div>
-//       <HeroSection/>
-//       <About/>
-//     </div>
-//   )
-// }
-
-// export default Home
+import Contact from "../Contact/Contact";
 
 const Home = () => {
   return (
-    <div className="scroll-auto">
-      <section id="home" className="scroll-mt-24">
+    <div className="scroll-smooth">
+      {/* Hero Section */}
+      <section id="home" className="min-h-screen scroll-mt-24">
         <HeroSection />
       </section>
 
-      <section id="about" className="scroll-mt-24">
+      {/* About Section */}
+      <section id="about" className="min-h-screen scroll-mt-24">
         <About />
       </section>
-      <section id="skills" className="scroll-mt-24">
+
+      {/* Skills Section */}
+      <section id="skills" className="min-h-screen scroll-mt-24">
         <Skills />
       </section>
-      <section id="services" className="scroll-mt-24">
+
+      {/* Services Section */}
+      <section id="services" className="min-h-screen scroll-mt-24">
         <Service />
       </section>
-      <section id="projects" className="scroll-mt-24">
+
+      {/* Projects Section */}
+      <section id="projects" className="min-h-screen scroll-mt-24">
         <Projects />
       </section>
-      <section id="contact" className="scroll-mt-24">
+
+      {/* Contact Section */}
+      <section id="contact" className="min-h-screen scroll-mt-24">
         <Contact />
       </section>
     </div>
