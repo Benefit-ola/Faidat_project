@@ -1,4 +1,4 @@
- import React from "react";
+import React from "react";
 
 import Button from "../../../share/Button";
 import { FaArrowDown } from "react-icons/fa";
@@ -9,11 +9,11 @@ const HeroSection = () => {
   return (
     <>
       <div
-        className=" flex justify-between w-full md:px-6 md:py-20  py-10  items-center gap-5 flex-col md:flex-col  lg:flex-row 
+        className=" flex justify-between w-full md:px-6 md:py-20  py-10  items-center gap-5 flex-col md:flex-col   lg:flex-row 
       "
       >
         <div className="p-10 w-full lg:w-1/2  space-y-4 text-center lg:text-left ">
-          <h1 className="font-bold md:text-5xl text-3xl leading-tight  md:w-[35.5rem] w-[20.5rem] animate-pulse ">  
+          <h1 className="font-bold md:text-5xl text-3xl leading-tight  md:w-[35.5rem] w-[20.5rem] animate-pulse ">
             Hi, I'm <span className="text-orange-400 ">Olawuyi Faidat</span>
             <span className="inline-block origin-bottom-right animate-wave">
               👋
@@ -23,11 +23,7 @@ const HeroSection = () => {
           <p className="font-semibold text-2xl text-gray-700  animate-pulse">
             <span>
               <Typewriter
-                words={[
-                  "Frontend Developer",
-                  
-                  "Web Developer",
-                ]}
+                words={["Frontend Developer", "Web Developer"]}
                 loop={true}
                 cursor
                 cursorStyle="|"
@@ -44,19 +40,23 @@ const HeroSection = () => {
 
           <div className="flex gap-4  ">
             <a href="projects">
-            <Button className="md:py-3 md:px-6 rounded-md py-2 px-4 bg-orange-300 hover:bg-orange-600">
-              <span className="flex items-center gap-2">
-                View My Work <FaArrowDown className="animate-bounce" />
-              </span>
-            </Button>
-</a>
+              <Button className="md:py-3 md:px-6 rounded-md py-2 px-4 bg-orange-300 hover:bg-orange-600">
+                <span className="flex items-center gap-2">
+                  View My Work <FaArrowDown className="animate-bounce" />
+                </span>
+              </Button>
+            </a>
             <Button className="py-3 px-6 rounded-md bg-orange-300 hover:bg-orange-600 ">
               Contact Me
             </Button>
           </div>
         </div>
         <div>
-          <img src={heroimage} alt="" className=" rounded-3xl object-cover w-[70%] mx-auto" />
+          <img
+            src={heroimage}
+            alt=""
+            className=" rounded-3xl object-cover w-[70%] mx-auto"
+          />
         </div>
       </div>
     </>
@@ -64,4 +64,3 @@ const HeroSection = () => {
 };
 
 export default HeroSection;
-

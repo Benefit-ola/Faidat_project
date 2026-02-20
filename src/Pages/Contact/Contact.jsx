@@ -170,8 +170,7 @@ const ContactSection = () => {
         <h1 className="text-5xl font-bold text-center ">
           Let's <span className="text-orange-500">Connect</span>
         </h1>
-        <p className="text-center  text-sm md:text-lg  mt-2 md:mb-8  ">
-          {" "}
+        <p className="text-center text-gray-500  text-sm md:text-lg  mt-2 md:mb-8  ">
           Have a project in mind? I'd love to hear from you!
         </p>
       </div>
@@ -192,26 +191,37 @@ const ContactSection = () => {
             <form className="w-full max-w-md space-y-5">
               <div className="relative group">
                 <MdOutlineMail className="text-2xl text-orange-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
-<p className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
+                <p
+                  className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
                    outline-none transition
-                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200">olawuyiodunolafaidat408@gmail.com</p>
+                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200"
+                >
+                  olawuyiodunolafaidat408@gmail.com
+                </p>
               </div>
 
               <div className="relative group">
                 <IoLocationOutline className="text-2xl text-orange-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
 
-                <p className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
+                <p
+                  className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
                    outline-none transition
-                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200">Lagos, Nigeria</p>
+                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200"
+                >
+                  Lagos, Nigeria
+                </p>
               </div>
 
               <div className="relative group">
                 <MdLocalPhone className="text-2xl text-orange-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
 
-              
-                <p className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
+                <p
+                  className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
                    outline-none transition
-                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200" >+234 814 336 8795</p>
+                   focus:border-orange-400 focus:ring-2 focus:ring-orange-200"
+                >
+                  +234 814 336 8795
+                </p>
               </div>
             </form>
           </div>

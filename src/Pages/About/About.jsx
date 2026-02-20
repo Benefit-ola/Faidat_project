@@ -36,7 +36,7 @@ const About = () => {
             <img
               src={heroimage}
               alt=""
-              className=" rounded-2xl object-cover w-[65%] mx-auto"
+              className=" rounded-2xl object-cover w-[75%] mx-auto"
             />
           </div>
           <div className="">

@@ -10,7 +10,7 @@ const Navbar = () => {
     <div className=" fixed top-0 left-0 w-full  shadow-md z-50 transition-all duration-500 ease-in-out  bg-gradient-to-r from-orange-100 via-orange-200 to-orange-300 ">
       <div className="p-4 max-w-7xl mx-auto ">
         <div className="flex justify-between  m">
-          <h2 className="font-bold text-2xl cursor-pointer">Faidat.Dev</h2>
+          <h2 className="font-bold text-2xl cursor-pointer">Faidat.<span className="text-orange-500">Dev</span></h2>
 
           <div
             className={`flex flex-col md:flex-row md:gap-6 items-center gap-4

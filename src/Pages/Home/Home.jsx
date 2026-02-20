@@ -36,12 +36,13 @@ const Home = () => {
        <section id="services" className="scroll-mt-24">
         <Service/>
       </section>
+         <section id="projects" className="scroll-mt-24">
+        <Projects/>
+      </section>
        <section id="contact" className="scroll-mt-24">
         <Contact/>
       </section>
-        <section id="projects" className="scroll-mt-24">
-        <Projects/>
-      </section>
+     
       
 
     </div>

@@ -7,6 +7,8 @@ export{default as html} from "../../assets/html-icon (1).webp";
 export{default as js} from "../../assets/js-icon.webp";
 export {default as tailwind} from "../../assets/Tailwindicon.png";
 export {default as react} from "../../assets/react.svg";
+export {default as img1} from "../../assets/img1.png";
+export {default as img2} from "../../assets/img2.png";
 
 export {default as git} from "../../assets/git-icon.webp";
 
