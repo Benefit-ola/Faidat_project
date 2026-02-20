@@ -19,7 +19,7 @@ const Index = () => {
           ))}
         </Routes>
         < Footer />
-      </BrowserRouter>
+    </BrowserRouter>
     </div>
   );
 };

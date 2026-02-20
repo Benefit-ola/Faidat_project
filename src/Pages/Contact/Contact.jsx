@@ -192,7 +192,7 @@ const ContactSection = () => {
               <div className="relative group">
                 <MdOutlineMail className="text-2xl text-orange-400 absolute top-1/2 left-4 -translate-y-1/2 group-focus-within:text-orange-400 transition" />
                 <p
-                  className="w-full border border-gray-300 rounded-lg px-4 py-3 pl-12
+                  className="w-full border  border-gray-300 rounded-lg px-4 py-3 pl-12
                    outline-none transition
                    focus:border-orange-400 focus:ring-2 focus:ring-orange-200"
                 >
