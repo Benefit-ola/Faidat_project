@@ -7,7 +7,7 @@ const projects = [
     title: "Food Recipe App",
     desc: "A web application that allows users to search for and view various food recipes.",
     image: img1,
-    live: "#",
+    live: "https://recipes-portfolio-2026.surge.sh",
     github: "https://github.com/Benefit-ola/Recipes",
   },
   {

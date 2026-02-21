@@ -1,23 +1,15 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-
-import Footer from "./pages/Footer/Footer";
+// import Footer from "./pages/Footer/Footer";
 import React from "react";
 // import { Navigator } from "./Route/Navigator";
 import Navbar from "./Components/NavBar/NavBar";
 import { Navigator } from "./Pages/route/Navigator/Navigator";
+import Footer from "./pages/Footer/Footer";
 
 const Index = () => {
   return (
     <div className="  " >
-      {/* <Navbar />
-      <main>
-        <HeroSection />
-        <AboutSection />
-        <SkillsSection />
-        <ProjectsSection />
-        <ContactSection />
-      </main>
-      <Footer /> */}
+
       <BrowserRouter>
       <Navbar/>
         <Routes>
@@ -26,8 +18,8 @@ const Index = () => {
             <Route key={index} path={items.path} element={items.element} />
           ))}
         </Routes>
-        <Footer/>
-      </BrowserRouter>
+        < Footer />
+    </BrowserRouter>
     </div>
   );
 };

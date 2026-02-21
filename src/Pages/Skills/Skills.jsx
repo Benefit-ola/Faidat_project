@@ -34,24 +34,29 @@ const Skills = () => {
         <div className="flex flex-col items-center">
           
           <h2 className="text-5xl font-bold mb-4">My <span className="text-orange-500">Skills</span></h2>
-          <p className="mb-6 text-gray-600 text-lg">
-            Technologies I work with to bring ideas to life
+          <p className="mb-6 text-gray-600 md:text-lg text-center text-sm">
+            Technologies I work with to bring ideas to life.
           </p>
         </div>
 
-        <div className=" flex  gap-6 mx-auto flex-wrap justify-center">
-          {skillsData.map((skill, index) => (
-            <div
-              key={index}
-              className="bg-white p-12 rounded-lg shadow-md hover:shadow-lg  duration-300 cursor-pointer transition-transform transform hover:-translate-y-2"
-            >
-              <div className=" w-14 h-14 mb-4 bg-orange-50 ">
-                <img src={skill.icon} alt={skill.title}  className="w-full h-full object-contain "/>
-              </div>
-              <h3 className="text-xl font-bold">{skill.title}</h3>
-            </div>
-          ))}
-        </div>
+      <div className="mx-auto grid grid-cols-2 md:grid-cols-6 gap-6 justify-center">
+  {skillsData.map((skill, index) => (
+    <div
+      key={index}
+      className="bg-white p-12 rounded-lg shadow-md hover:shadow-lg duration-300 cursor-pointer transition-transform transform hover:-translate-y-2"
+    >
+      <div className="w-14 h-14 mb-4 bg-orange-50">
+        <img
+          src={skill.icon}
+          alt={skill.title}
+          className="w-full h-full object-contain"
+        />
+      </div>
+
+      <h3 className="text-xl font-bold">{skill.title}</h3>
+    </div>
+  ))}
+</div>
       </div>
     </>
   );

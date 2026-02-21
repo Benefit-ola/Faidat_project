@@ -106,9 +106,14 @@ const Service = () => {
 
   return (
     <section className="py-12 px-6">
-      <h2 className="text-center text-4xl md:text-5xl font-bold mb-12">
+      <div className="mb-10"> <h2 className="text-center text-4xl md:text-5xl font-bold ">
         My <span className="text-orange-500">Services</span>
       </h2>
+      <p className="mt-5 text-gray-600 md:text-lg text-center text-sm ">
+        I offer a range of services to help bring your ideas to life 
+      </p>
+      </div>
+     
 
       <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
         {services.map((service, index) => (
